@@ -1,12 +1,13 @@
 A quote.
 
-1.1 Your privacy is very important. When you use Confidence Wallet  (hereinafter referred to as “Confidence Wallet ” or the “Application”), as the service provider, we (Confidence Wallet  or the Platform) may collect and use your relevant information. This Privacy Policy will explain how we collect, use, store and share your private information and how you can access, update, control and protect this information on the basis of the Terms of Use.
+Dear Confidence Wallet users (hereinafter referred to as "you"), FINANCE CHANGE ADVISORY LIMITED (hereinafter referred to as "we") value the privacy of users and know the importance of personal information to you. We will comply with the provisions of laws and regulations, Protect your personal information and privacy. We are committed to maintaining your trust and protecting your personal information by adhering to the following principles: the principle of consistency of rights and responsibilities, the principle of clarity of purpose, the principle of opt-in consent, the principle of minimum necessity, the principle of ensuring security, the principle of subject participation, the principle of openness and transparency, etc. At the same time, we promise that we will take appropriate security measures to protect your personal information in accordance with the industry's mature security standards.
 
-1.2 By using or continuing to use our Confidence Wallet  Application Services (the “Service”), you consent to us collecting, using, storing and sharing your information in accordance with this Privacy Policy.
+1.1 Your privacy is very important. When you use Confidence Wallet (hereinafter referred to as “Confidence Wallet ” or the “Application”), as the service provider, we (Confidence Wallet or the Platform) may collect and use your relevant information. This Privacy Policy will explain how we collect, use, store and share your private information and how you can access, update, control and protect this information on the basis of the Terms of Use.
 
-2. Information we may collect
+1.2 By using or continuing to use our Confidence Wallet Application Services (the “Service”), you consent to us collecting, using, storing and sharing your information in accordance with this Privacy Policy.
 
-2.1 When you use Confidence Wallet , we may need to collect, store and use the following information about you. If you do not provide this information, you may not be able to register as a User of Confidence Wallet  or use Confidence Wallet ’s services, or your use of the Services may be impaired.
+Information we may collect
+2.1 When you use Confidence Wallet , we may need to collect, store and use the following information about you. If you do not provide this information, you may not be able to register as a User of Confidence Wallet or use Confidence Wallet ’s services, or your use of the Services may be impaired.
 
 · 2.0.1 Personal information you provide to us when registering an account or using our services, such as telephone number, name, date of birth, etc.;
 
@@ -28,7 +29,7 @@ A quote.
 
 · 2.1.0 Your geographic location information collected through GPS, WiFi, base station, Bluetooth, IP address and other means when you use the Service;
 
-· 2.1.1 You can close the geo-location information permission of Confidence Wallet  in the system to stop our collection of your geo-location information, but this will result in the failure of our service.
+· 2.1.1 You can close the geo-location information permission of Confidence Wallet in the system to stop our collection of your geo-location information, but this will result in the failure of our service.
 
 Three. How might we use information
 
@@ -60,7 +61,7 @@ How do you access and control your information
 
 V. How do we share your information
 
-Confidence Wallet  will not share your personal information with any third party without your consent, except in the following circumstances:
+Confidence Wallet will not share your personal information with any third party without your consent, except in the following circumstances:
 
 5.1 us your personal information with our affiliates, partners, and third party service suppliers, contractors, and agents (such as representative or push notification we send E-mail communications service providers, provide us with the location data of map service provider) share (they may not be located in your field), used for the following purposes:
 
@@ -68,7 +69,7 @@ Confidence Wallet  will not share your personal information with any third party
 
 5.3 Achieve the purposes described in the section “How we may Use the Information”;
 
-5.4 Perform our obligations and exercise our rights under the Confidence Wallet  User Agreement or this Privacy Policy;
+5.4 Perform our obligations and exercise our rights under the Confidence Wallet User Agreement or this Privacy Policy;
 
 5.5 Understand, maintain and improve our services. If we or our affiliates share your Personal Information with any of these third parties, we will endeavor to ensure that such third parties comply with this Privacy Policy and other appropriate confidentiality and security measures that we require them to comply with when using your Personal Information.
 
@@ -90,12 +91,11 @@ Vi. Information you share
 
 Therefore, please seriously consider the content of the information you upload, publish and exchange through our services. In some cases, you may control the range of users who have access to your shared information through the privacy Settings of some of our services.
 
-In accordance with the Confidence Wallet  User Agreement, you grant Confidence Wallet  a free, irrevocable, unlimited, sublicensable or transferable exclusive worldwide license to use the content you submit, POI, etc. These content information may contain your signature and other associated information, you can contact us to cancel your associated information. If the content is infringing or illegal, you can use the feedback function in the APP to contact us.
+In accordance with the Confidence Wallet User Agreement, you grant Confidence Wallet a free, irrevocable, unlimited, sublicensable or transferable exclusive worldwide license to use the content you submit, POI, etc. These content information may contain your signature and other associated information, you can contact us to cancel your associated information. If the content is infringing or illegal, you can use the feedback function in the APP to contact us.
 
 Vii. Sensitive personal information submitted by you
 
-Some personal information may be considered sensitive because of its special characteristics, such as your race, religion, personal health and medical information, etc. The content and information you provide, upload or publish in our services may disclose your sensitive personal information. You need to carefully consider whether to use our services to disclose your sensitive personal information. You agree that your sensitive personal Information will be treated for the purposes and in the manner described in this Privacy Policy.
-Viii. Retention, storage and protection of personal Information
+Some personal information may be considered sensitive because of its special characteristics, such as your race, religion, personal health and medical information, etc. The content and information you provide, upload or publish in our services may disclose your sensitive personal information. You need to carefully consider whether to use our services to disclose your sensitive personal information. You agree that your sensitive personal Information will be treated for the purposes and in the manner described in this Privacy Policy. Viii. Retention, storage and protection of personal Information
 
 8.1 We will only retain your personal information for the period necessary for the purposes described in this Privacy Policy and for the time period required by laws and regulations.
 
@@ -127,8 +127,7 @@ X. Mail and information we may send to you
 
 10.3 Third Party Services in our Services: Our services may include or link to social media or other services (including websites) provided by third parties. For example: • You can use the “Share” button to share certain content to our services, or you can use a third-party connection service to log in to our services. These functions may collect your information (including your log information) and may install cookies on your computer so as to operate the above functions properly; And • We provide you with links through advertising or other means of our services that enable you to access third party services or websites. Such third-party social media or other services are operated by the relevant third party. Your use of such third party’s social media services or other services (including any personal information you provide to such third party) is governed by the third party’s own terms of Service and Personal Information Protection Statement (not this Privacy Policy), which you need to read carefully. This Privacy Policy applies only to any information collected by us and does not apply to the services provided by any third party or the rules governing the use of information by any third party, and we are not responsible for any third party’s use of the information provided by you.
 
-11. Age restrictions
-
+Age restrictions
 11.1 We recommend that any minor should obtain prior consent from his/her parents or legal guardian (hereinafter referred to as “guardian”) to participate in online activities. We will protect minors’ information in accordance with relevant national laws and regulations.
 
 11.2 We encourage parents or guardians to guide minors under the age of 18 to use our services. We recommend that minors encourage their parents or guardians to read this Privacy Policy and that minors seek consent and guidance from their parents or guardians before submitting personal information.
@@ -139,11 +138,10 @@ Xii. Scope of application of privacy Policy
 
 12.1 This Privacy Policy applies to all of our services, except for certain services. These specific services will be subject to specific privacy policies. Specific privacy policies for specific services will be more specific about how we use your information in those services. The Privacy Policy for this particular Service forms part of this Privacy Policy. If the privacy Policy of a particular service is inconsistent with this Privacy Policy, the privacy policy of that particular service shall apply.
 
-12.2 Except as otherwise provided in this Privacy Policy, the terms used in this Privacy Policy will have the same meaning as those defined in the Confidence Wallet  User Agreement.
+12.2 Except as otherwise provided in this Privacy Policy, the terms used in this Privacy Policy will have the same meaning as those defined in the Confidence Wallet User Agreement.
 
 12.3 Please note that this Privacy Policy does not apply to information collected by third party services (including any third party websites) accessed through our services; Information collected through other companies or agencies that advertise on our services.
 
 Xiii. Changes to this Privacy Policy
 
-13.1 We may modify the terms of this Privacy Policy from time to time, and such modifications form part of this Privacy Policy. If such modification materially reduces your rights under this Privacy Policy, you may choose to stop using the services provided by us; In this case, if you continue to use our services, you agree to be bound by this Revised Privacy Policy.
-©
+13.1 We may modify the terms of this Privacy Policy from time to time, and such modifications form part of this Privacy Policy. If such modification materially reduces your rights under this Privacy Policy, you may choose to stop using the services provided by us; In this case, if you continue to use our services, you agree to be bound by this Revised Privacy Policy. ©
