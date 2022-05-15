@@ -1,9 +1,9 @@
 
-1.1 Your privacy is very important. When you use Little Flower Coffebox (hereinafter referred to as “Little Flower Coffebox ” or the “Application”), as the service provider, we (Little Flower Coffebox or the Platform) may collect and use your relevant information. This Privacy Policy will explain how we collect, use, store and share your private information and how you can access, update, control and protect this information on the basis of the Terms of Use.
+1.1 Your privacy is very important. When you use PP Coffeebox (hereinafter referred to as “PP Coffeebox ” or the “Application”), as the service provider, we (PP Coffeebox or the Platform) may collect and use your relevant information. This Privacy Policy will explain how we collect, use, store and share your private information and how you can access, update, control and protect this information on the basis of the Terms of Use.
 
-1.2 By using or continuing to use our Little Flower Coffebox Application Services (the “Service”), you consent to us collecting, using, storing and sharing your information in accordance with this Privacy Policy.
+1.2 By using or continuing to use our PP Coffeebox Application Services (the “Service”), you consent to us collecting, using, storing and sharing your information in accordance with this Privacy Policy.
 
-Information we may collect 2.1 When you use Little Flower Coffebox , we may need to collect, store and use the following information about you. If you do not provide this information, you may not be able to register as a User of Little Flower Coffebox or use Little Flower Coffebox ’s services, or your use of the Services may be impaired.
+Information we may collect 2.1 When you use PP Coffeebox , we may need to collect, store and use the following information about you. If you do not provide this information, you may not be able to register as a User of PP Coffeebox or use PP Coffeebox ’s services, or your use of the Services may be impaired.
 
 · 2.0.1 Personal information you provide to us when registering an account or using our services, such as telephone number, name, date of birth, etc.;
 
@@ -25,7 +25,7 @@ Information we may collect 2.1 When you use Little Flower Coffebox , we may need
 
 · 2.1.0 Your geographic location information collected through GPS, WiFi, base station, Bluetooth, IP address and other means when you use the Service;
 
-· 2.1.1 You can close the geo-location information permission of Little Flower Coffebox in the system to stop our collection of your geo-location information, but this will result in the failure of our service.
+· 2.1.1 You can close the geo-location information permission of PP Coffeebox in the system to stop our collection of your geo-location information, but this will result in the failure of our service.
 
 Three. How might we use information
 
@@ -45,7 +45,7 @@ Three. How might we use information
 
 · 3.1.7 Management software upgrade and certification;
 
-· 3.1.8 Determine your permission to use Little Flower Coffebox ;
+· 3.1.8 Determine your permission to use PP Coffeebox ;
 
 · 3.1.9 Comply with the requirements of relevant laws and regulations, departmental rules and government directives;
 
@@ -57,7 +57,7 @@ How do you access and control your information
 
 V. How do we share your information
 
-Little Flower Coffebox will not share your personal information with any third party without your consent, except in the following circumstances:
+PP Coffeebox will not share your personal information with any third party without your consent, except in the following circumstances:
 
 5.1 us your personal information with our affiliates, partners, and third party service suppliers, contractors, and agents (such as representative or push notification we send E-mail communications service providers, provide us with the location data of map service provider) share (they may not be located in your field), used for the following purposes:
 
@@ -65,7 +65,7 @@ Little Flower Coffebox will not share your personal information with any third p
 
 5.3 Achieve the purposes described in the section “How we may Use the Information”;
 
-5.4 Perform our obligations and exercise our rights under the Little Flower Coffebox User Agreement or this Privacy Policy;
+5.4 Perform our obligations and exercise our rights under the PP Coffeebox User Agreement or this Privacy Policy;
 
 5.5 Understand, maintain and improve our services. If we or our affiliates share your Personal Information with any of these third parties, we will endeavor to ensure that such third parties comply with this Privacy Policy and other appropriate confidentiality and security measures that we require them to comply with when using your Personal Information.
 
@@ -87,7 +87,7 @@ Vi. Information you share
 
 Therefore, please seriously consider the content of the information you upload, publish and exchange through our services. In some cases, you may control the range of users who have access to your shared information through the privacy Settings of some of our services.
 
-In accordance with the Little Flower Coffebox User Agreement, you grant Little Flower Coffebox a free, irrevocable, unlimited, sublicensable or transferable exclusive worldwide license to use the content you submit, POI, etc. These content information may contain your signature and other associated information, you can contact us to cancel your associated information. If the content is infringing or illegal, you can use the feedback function in the APP to contact us.
+In accordance with the PP Coffeebox User Agreement, you grant PP Coffeebox a free, irrevocable, unlimited, sublicensable or transferable exclusive worldwide license to use the content you submit, POI, etc. These content information may contain your signature and other associated information, you can contact us to cancel your associated information. If the content is infringing or illegal, you can use the feedback function in the APP to contact us.
 
 Vii. Sensitive personal information submitted by you
 
@@ -133,7 +133,7 @@ Xii. Scope of application of privacy Policy
 
 12.1 This Privacy Policy applies to all of our services, except for certain services. These specific services will be subject to specific privacy policies. Specific privacy policies for specific services will be more specific about how we use your information in those services. The Privacy Policy for this particular Service forms part of this Privacy Policy. If the privacy Policy of a particular service is inconsistent with this Privacy Policy, the privacy policy of that particular service shall apply.
 
-12.2 Except as otherwise provided in this Privacy Policy, the terms used in this Privacy Policy will have the same meaning as those defined in the Little Flower Coffebox User Agreement.
+12.2 Except as otherwise provided in this Privacy Policy, the terms used in this Privacy Policy will have the same meaning as those defined in the PP Coffeebox User Agreement.
 
 12.3 Please note that this Privacy Policy does not apply to information collected by third party services (including any third party websites) accessed through our services; Information collected through other companies or agencies that advertise on our services.
 
