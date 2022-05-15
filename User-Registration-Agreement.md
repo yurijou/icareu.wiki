@@ -1,6 +1,6 @@
-Little Flower CoffeboxAPP is a Internet application developed by our team to share information about coffee.
+PP CoffeeboxAPP is a Internet application developed by our team to share information about coffee.
 
-Please read and abide by the User Registration Service Agreement (the "Agreement"), especially the Privacy Terms and disclaimers. Unless you have read and accept all terms of this Agreement, you are not authorized to download, install or use the Software and related services. You may voluntarily cancel or stop using the Services provided by Little Flower CoffeboxAPP, and by using the Services, you are deemed to have read and agreed to be bound by this Agreement.
+Please read and abide by the User Registration Service Agreement (the "Agreement"), especially the Privacy Terms and disclaimers. Unless you have read and accept all terms of this Agreement, you are not authorized to download, install or use the Software and related services. You may voluntarily cancel or stop using the Services provided by PP CoffeeboxAPP, and by using the Services, you are deemed to have read and agreed to be bound by this Agreement.
 
 Article 1 Declaration of Rights
 
@@ -58,7 +58,7 @@ Article 4 User Instructions
 
 4.8. Privacy protection
 
-4.9. In order to better improve the product experience, and continue to provide the best service for mobile users. Little Flower CoffeboxAPP collects and uses your device and other related information in a manner that does not involve the user's privacy:
+4.9. In order to better improve the product experience, and continue to provide the best service for mobile users. PP CoffeeboxAPP collects and uses your device and other related information in a manner that does not involve the user's privacy:
 
 4.10. The Little Flower Tea team has formulated strict processing rules and security protection measures for users' uploaded information to ensure that users' information is not collected beyond the purpose and scope, the uploaded information is safe, and the uploaded information is not abused. The Little Flower Tea Team will not provide users' uploaded files and information to any third party except with the express consent of users and as expressly required by law.
 
